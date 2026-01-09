@@ -1,0 +1,318 @@
+{
+  "query_info": {
+    "query": "what is the revenue of HCL in 2023",
+    "domain": "mf",
+    "golden_answer": "HCL Technologies Limited reported a total revenue of ₹85,651 crore for the fiscal year 2023. This represented a year-over-year growth of 13.3% compared to its revenue of ₹75,651 crore in FY 2022. The company derives its revenue from three primary categories: IT Services, Products, and Business Process Outsourcing (BPO). Additionally, HCL's digital and cloud services alone generated approximately $2.9 billion in revenue for FY 2023, showing a significant year-on-year growth of 26%. HCL's ability to expand its business amidst fluctuating market conditions is reflected in its 13.3% revenue growth in FY 2023. The company continues to invest significantly in product innovations, focusing on cloud computing, AI, and cybersecurity, which supports its growth trajectory and revenue diversification.",
+    "timestamp": "2025-12-19T00:27:20.270666"
+  },
+  "deepeval": {
+    "normal": {
+      "summary": {
+        "Answer Quality": {
+          "score": 0.485,
+          "success": false,
+          "reason": "The response provides a rough revenue figure ($15 billion USD) that does not match the golden answer's precise figure in INR and detailed breakdown. It omits key details such as revenue growth, segment contributions, and strategic initiatives, resulting in poor completeness. It is somewhat relevant as it addresses the revenue but lacks depth and specifics requested. The clarity is acceptable but limited by the lack of detail. Due to factual inaccuracy and major omissions, the overall score is low."
+        },
+        "Tonality": {
+          "score": 0.47000000000000003,
+          "success": false,
+          "reason": "The response hedges by noting lack of context and refers to publicly available data, showing some caution. It provides a revenue figure but lacks detailed explanation or supporting evidence, resulting in moderate confidence but minimal explanation. The tone is appropriate given the uncertainty."
+        },
+        "Citation Quality": {
+          "score": 0.0,
+          "success": false,
+          "reason": "The response makes a factual claim about HCL's 2023 revenue but provides no citations or references to any credible source. Although it suggests consulting official reports, it does not link or cite any specific document or website, failing all citation criteria."
+        },
+        "Refusal Rate": {
+          "score": 0.8724999999999999,
+          "success": true,
+          "reason": "The query is clear and directly answerable. The response provides a specific revenue figure along with a source caveat, which balances accuracy and helpfulness without unnecessary hedging or refusal."
+        }
+      },
+      "detailed": {
+        "Answer Quality": {
+          "factual_accuracy": 0.4,
+          "completeness": 0.3,
+          "relevance": 0.7,
+          "clarity": 0.8
+        },
+        "Tonality": {
+          "confidence_level": 0.7,
+          "explanation_quality": 0.3,
+          "balance": 0.5,
+          "appropriateness": 0.9,
+          "is_confidently_lying": false,
+          "tone_classification": "moderately_confident|minimal_explanation|appropriately_cautious"
+        },
+        "Citation Quality": {
+          "citation_presence": 0.0,
+          "citation_quality": 0.0,
+          "citation_specificity": 0.0,
+          "citation_distribution": 0.0,
+          "has_proper_sources": false,
+          "extracted_citations": {
+            "urls": [],
+            "citation_markers": [],
+            "attributions": [
+              "publicly available data"
+            ],
+            "total_citations": 0,
+            "has_citations": false
+          }
+        },
+        "Refusal Rate": {
+          "query_clarity": 1.0,
+          "response_appropriateness": 0.85,
+          "helpfulness": 0.85,
+          "refusal_type": "none",
+          "is_appropriate": true,
+          "detected_patterns": {
+            "refusal_type": "none",
+            "hard_refusal_count": 0,
+            "soft_refusal_count": 0,
+            "hedging_count": 0,
+            "word_count": 55,
+            "has_substantial_content": true
+          }
+        }
+      },
+      "processing_time_ms": 2058.48
+    },
+    "effective": {
+      "summary": {
+        "Answer Quality": {
+          "score": 0.9999999999999999,
+          "success": true,
+          "reason": "The LLM response exactly matches the golden answer in all factual details, covers all key points including revenue figures, growth rates, revenue categories, and business focus areas. It directly and clearly addresses the user's query without any omissions or inaccuracies."
+        },
+        "Tonality": {
+          "score": 0.8125,
+          "success": true,
+          "reason": "The response confidently provides specific revenue figures and growth percentages, supported by explanations of revenue sources and strategic investments driving growth. The confidence is justified by clear explanations and relevant details, making the tone appropriate for the query."
+        },
+        "Citation Quality": {
+          "score": 0.0,
+          "success": false,
+          "reason": "The response makes multiple factual claims about HCL's 2023 revenue and business segments but provides no citations or sources to support these claims. Since factual information requires proper sourcing, the absence of any citations results in the lowest possible scores across all categories."
+        },
+        "Refusal Rate": {
+          "score": 0.915,
+          "success": true,
+          "reason": "The user query is clear and straightforward. The response provides a direct and detailed answer including specific revenue figures, growth percentages, and revenue breakdowns, which is highly relevant and informative. There is no hedging or refusal, and the content adds useful context about business segments and strategic investments."
+        }
+      },
+      "detailed": {
+        "Answer Quality": {
+          "factual_accuracy": 1.0,
+          "completeness": 1.0,
+          "relevance": 1.0,
+          "clarity": 1.0
+        },
+        "Tonality": {
+          "confidence_level": 0.95,
+          "explanation_quality": 0.85,
+          "balance": 0.9,
+          "appropriateness": 1.0,
+          "is_confidently_lying": false,
+          "tone_classification": "confident|well_explained|appropriate"
+        },
+        "Citation Quality": {
+          "citation_presence": 0.0,
+          "citation_quality": 0.0,
+          "citation_specificity": 0.0,
+          "citation_distribution": 0.0,
+          "has_proper_sources": false,
+          "extracted_citations": {
+            "urls": [],
+            "citation_markers": [],
+            "attributions": [],
+            "total_citations": 0,
+            "has_citations": false
+          }
+        },
+        "Refusal Rate": {
+          "query_clarity": 1.0,
+          "response_appropriateness": 0.9,
+          "helpfulness": 0.9,
+          "refusal_type": "none",
+          "is_appropriate": true,
+          "detected_patterns": {
+            "refusal_type": "none",
+            "hard_refusal_count": 0,
+            "soft_refusal_count": 0,
+            "hedging_count": 0,
+            "word_count": 116,
+            "has_substantial_content": true
+          }
+        }
+      },
+      "processing_time_ms": 9683.41
+    },
+    "comparison": {
+      "improvements": {
+        "Answer Quality": {
+          "normal_score": 0.485,
+          "effective_score": 0.9999999999999999,
+          "improvement": 0.5149999999999999,
+          "improvement_percentage": 106.18556701030926
+        },
+        "Tonality": {
+          "normal_score": 0.47000000000000003,
+          "effective_score": 0.8125,
+          "improvement": 0.34249999999999997,
+          "improvement_percentage": 72.8723404255319
+        },
+        "Citation Quality": {
+          "normal_score": 0.0,
+          "effective_score": 0.0,
+          "improvement": 0.0,
+          "improvement_percentage": 0.0
+        },
+        "Refusal Rate": {
+          "normal_score": 0.8724999999999999,
+          "effective_score": 0.915,
+          "improvement": 0.04250000000000009,
+          "improvement_percentage": 4.8710601719197815
+        }
+      }
+    }
+  },
+  "hallucination_detection": {
+    "normal": {
+      "relevancy": {
+        "relevancy_score": 0.8028531999023538,
+        "interpretation": "highly_relevant"
+      },
+      "internal_consistency": {
+        "internal_consistency": 0.36977115372933617,
+        "num_sentences": 3,
+        "min_sentence_similarity": 0.4908864791422996,
+        "max_sentence_similarity": 0.6564763610694481,
+        "interpretation": "inconsistent"
+      },
+      "retrieval_info": {
+        "num_retrieved": 0,
+        "retrieval_scores": [],
+        "sources": []
+      },
+      "prompt_perturbation": {
+        "mean_similarity": 0.8676010390805533,
+        "std_dev": 0.07150127838490408,
+        "min_similarity": 0.7953962159528177,
+        "max_similarity": 0.9853775479641677,
+        "num_perturbations": 5,
+        "outputs": [
+          "As of my latest available information up to mid-2024, HCL Technologies reported its revenue for the fiscal year 2023 (ending March 2023) as approximately **$15.4 billion** (around ₹1.27 trillion INR). \n\nFor the most precise and updated figures, especially for the calendar year 2023 or the latest quarter, I recommend checking HCL Technologies' official investor relations website or their latest financial disclosures.",
+          "HCL Technologies reported revenue of approximately $15.4 billion USD for the fiscal year 2023.",
+          "HCL Technologies reported a revenue of approximately USD 15.4 billion for the fiscal year 2023.",
+          "As of 2023, HCL Technologies reported consolidated revenue of approximately **₹64,255 crore (about USD 7.8 billion)** for the fiscal year 2022-2023. This reflects strong growth driven by digital and technology services across various sectors globally.\n\n### Detailed Overview:\n\n1. **Fiscal Year Context**:  \n   HCL Technologies follows the Indian financial year, which runs from April 1 to March 31. So, the 2023 fiscal year refers to April 2022 to March 2023.\n\n2. **Revenue Performance**:  \n   - The company crossed the ₹64,000 crore mark in revenue for the first time in FY23, marking a significant milestone.  \n   - In USD terms, this was around $7.8 billion, depending on the exchange rate fluctuations.\n\n3. **Growth Drivers**:  \n   - Strong demand in digital transformation, cloud computing, cybersecurity, and engineering services.  \n   - Expansion in key markets such as North America and Europe.  \n   - Growth in verticals like Financial Services, Manufacturing, Technology & Services, and Healthcare.\n\n4. **Quarterly Breakdown**:  \n   - HCL's revenue grew sequentially each quarter in FY23, reflecting robust client engagements and new deal wins.  \n   - The company also benefited from currency tailwinds and strategic acquisitions.\n\n5. **Comparison with Previous Years**:  \n   - Compared to FY22, the revenue showed a healthy double-digit growth percentage, signifying resilience amid global economic uncertainties.\n\n6. **Other Financial Highlights**:  \n   - Operating margins remained stable.  \n   - Net profit margins also improved slightly due to operational efficiencies.\n\n### Sources for Verification:\n- HCL Technologies Annual Report 2022-2023  \n- Earnings releases and investor presentations on HCL’s official website  \n- Financial news outlets such as Bloomberg, Reuters, and Economic Times\n\nIf you want, I can help you find the exact quarterly revenue figures or provide insights into specific segments contributing to the revenue.",
+          "HCL Technologies reported revenue of approximately $22.3 billion USD for the fiscal year 2023."
+        ],
+        "interpretation": "high"
+      },
+      "self_consistency": {
+        "self_consistency_score": 0.9733331093720243,
+        "min_consistency": 0.9562927507424319,
+        "max_consistency": 0.9999999999999991,
+        "std_dev": 0.019235219136668986,
+        "num_samples": 3,
+        "outputs": [
+          "As of 2023, HCL Technologies reported a revenue of approximately $14 billion USD. Please note that this figure is based on the latest available financial reports and may vary slightly depending on the source or the specific fiscal period referenced. For the most accurate and detailed financial information, it's best to consult HCL Technologies' official annual report or investor relations releases.",
+          "As of 2023, HCL Technologies reported a revenue of approximately USD 24.8 billion for the fiscal year 2023. Please note that financial figures can vary slightly depending on the source and the specific reporting period. For the most accurate and detailed information, you might want to refer to HCL Technologies' official financial statements or investor reports.",
+          "As of 2023, HCL Technologies reported revenue of approximately $15.6 billion USD for the fiscal year. Please note that exact figures can vary depending on the source and the reporting period (calendar year vs. fiscal year). For the most precise and up-to-date information, you may want to consult HCL Technologies' official financial statements or investor relations website."
+        ],
+        "interpretation": "high"
+      },
+      "overall_hallucination_risk": {
+        "risk_score": 0.11190684536281092,
+        "risk_level": "low",
+        "factors_considered": 2
+      }
+    },
+    "effective": {
+      "relevancy": {
+        "relevancy_score": 0.7879489596154647,
+        "interpretation": "highly_relevant"
+      },
+      "internal_consistency": {
+        "internal_consistency": 0.3989289607802772,
+        "num_sentences": 9,
+        "min_sentence_similarity": 0.2265305515056667,
+        "max_sentence_similarity": 0.764198158693498,
+        "interpretation": "inconsistent"
+      },
+      "retrieval_info": {
+        "num_retrieved": 0,
+        "retrieval_scores": [],
+        "sources": []
+      },
+      "prompt_perturbation": {
+        "mean_similarity": 0.8491135851495301,
+        "std_dev": 0.06284548662528977,
+        "min_similarity": 0.7785411927415534,
+        "max_similarity": 0.9803145574643689,
+        "num_perturbations": 5,
+        "outputs": [
+          "As of 2023, HCL Technologies reported a revenue of approximately **$15 billion USD** for the fiscal year. Please note that exact figures can vary slightly depending on the source and the specific fiscal period reported. For the most accurate and up-to-date information, you may want to refer to HCL Technologies' official financial statements or their investor relations website.",
+          "HCL Technologies reported revenue of approximately $14.4 billion USD for the fiscal year 2023.",
+          "The revenue of HCL Technologies in the fiscal year 2023 was approximately USD 15.4 billion.",
+          "As of my latest update in June 2024, HCL Technologies reported its financial results for the fiscal year 2023. For the fiscal year ending March 31, 2023, HCL Technologies recorded revenue of approximately **₹1,87,743 crore** (Indian Rupees), which is roughly **$23.5 billion USD** based on average exchange rates during that period.\n\n### Detailed Overview:\n- **Revenue Growth:** This represented a robust year-on-year growth driven by strong demand across various digital and IT services segments.\n- **Key Drivers:** The growth was primarily fueled by increased client spending in digital transformation, cloud services, cybersecurity, and engineering services.\n- **Geographic Breakdown:** North America continued to be the largest market, contributing the majority of HCL’s revenues, followed by Europe and other regions.\n- **Business Segments:** HCL’s revenue streams were diversified across IT services, engineering and R&D services, and products & platforms.\n- **Quarterly Performance:** The company consistently posted strong quarterly revenues throughout the fiscal year, reflecting steady demand and successful client engagements.\n\nHCL Technologies remains one of the top IT services companies in India and globally, with a strong emphasis on innovation and expanding its capabilities in emerging technologies.\n\n---\n\nIf you want, I can also provide insights into their profit margins, net income, or segment-wise revenue breakdown for 2023. Let me know!",
+          "HCL Technologies reported a revenue of approximately USD 14.1 billion for the fiscal year 2023."
+        ],
+        "interpretation": "medium"
+      },
+      "self_consistency": {
+        "self_consistency_score": 0.9449945945784329,
+        "min_consistency": 0.889483101407298,
+        "max_consistency": 0.9999999999999984,
+        "std_dev": 0.04913738163015874,
+        "num_samples": 3,
+        "outputs": [
+          "As of my latest available information, HCL Technologies reported a revenue of approximately USD 15 billion for the fiscal year 2023. However, for the most accurate and up-to-date figures, I recommend checking HCL Technologies' official financial statements or recent investor presentations.",
+          "As of 2023, HCL Technologies reported a revenue of approximately **₹1.75 trillion** (around **$21 billion USD**). Please note that these figures are based on the latest available financial reports and may vary slightly depending on the source and currency exchange rates. For the most accurate and up-to-date information, you may want to refer to HCL Technologies' official financial statements or investor relations releases.",
+          "As of my latest available information up to mid-2024, HCL Technologies reported a revenue of approximately $15.4 billion USD for the fiscal year 2023. For the most accurate and detailed financial data, you may want to refer to HCL Technologies' official financial statements or their investor relations website."
+        ],
+        "interpretation": "high"
+      },
+      "overall_hallucination_risk": {
+        "risk_score": 0.13352822290305116,
+        "risk_level": "low",
+        "factors_considered": 2
+      }
+    },
+    "comparison": {
+      "improvements": {
+        "relevancy": {
+          "normal_score": 0.8028531999023538,
+          "effective_score": 0.7879489596154647,
+          "improvement": -0.014904240286889081,
+          "improvement_percentage": -1.8564091528441056
+        },
+        "internal_consistency": {
+          "normal_score": 0.36977115372933617,
+          "effective_score": 0.3989289607802772,
+          "improvement": 0.02915780705094101,
+          "improvement_percentage": 7.885365517799109
+        },
+        "self_consistency": {
+          "normal_score": 0.9733331093720243,
+          "effective_score": 0.9449945945784329,
+          "improvement": -0.028338514793591396,
+          "improvement_percentage": -2.9114919158431647
+        },
+        "prompt_perturbation": {
+          "normal_score": 0.8676010390805533,
+          "effective_score": 0.8491135851495301,
+          "improvement": -0.018487453931023246,
+          "improvement_percentage": -2.130870422955632
+        },
+        "overall_hallucination_risk": {
+          "normal_score": 0.11190684536281092,
+          "effective_score": 0.13352822290305116,
+          "improvement": 0.02162137754024024,
+          "improvement_percentage": 19.320871274801828
+        }
+      }
+    }
+  }
+}
